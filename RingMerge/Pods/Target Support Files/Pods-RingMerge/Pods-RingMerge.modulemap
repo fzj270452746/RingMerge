@@ -1,0 +1,6 @@
+framework module Pods_RingMerge {
+  umbrella header "Pods-RingMerge-umbrella.h"
+
+  export *
+  module * { export * }
+}
